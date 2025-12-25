@@ -1,0 +1,20 @@
+{
+  "inv_map": {
+    "0": "ambos",
+    "1": "blanco",
+    "2": "firma",
+    "3": "sello"
+  },
+  "tau_global": 0.25,
+  "routes_es": {
+    "ambos": "STORE_BOTH",
+    "blanco": "NONE",
+    "firma": "ONLY_SIGNATURE",
+    "sello": "ONLY_STAMP"
+  },
+  "onehot_order": ["STORE_BOTH", "NONE", "ONLY_SIGNATURE", "ONLY_STAMP"],
+  "preprocess": {
+    "resize": [224, 224],
+    "rescale": "x/255.0"
+  }
+}

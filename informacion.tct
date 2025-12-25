@@ -1,0 +1,10 @@
+para el sistema de partes diario del ejercito 
+primero ipcnfig para que los dos sistemas esten con las ipcnfig
+segundo crear con el nombre de la base de datos 
+tercero xamp ir al sqlinit y desacaticar sqllite 
+tercero comandos 
+php artisan serve --host=192.168.0.181 --port=8000
+php artisan migrate:fresh
+php artisan db:seed      
+;extencion=pdo_pgsql
+          =pgsql   hay que quitar ;
